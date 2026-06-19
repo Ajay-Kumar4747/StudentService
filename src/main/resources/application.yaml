@@ -7,8 +7,8 @@ spring:
 
   datasource:
     url: jdbc:postgresql://localhost:5432/postgres
-    username: postgres
-    password: 4747
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
 
 
   jpa:
